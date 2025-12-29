@@ -1,5 +1,4 @@
 import { getExamService } from "../services/exams.service";
-
 export async function getExams() {
   try {
     const response = await getExamService();
